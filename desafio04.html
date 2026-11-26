@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio 04 - Tech Assistência</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <!-- BARRA DE NAVEGAÇÃO -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">DS • Bootstrap 5</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPortifolio" aria-controls="menuPortifolio" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPortifolio">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Início</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="desafio01.html">Desafio 01</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="desafio02.html">Desafio 02</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="desafio03.html">Desafio 03</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="desafio04.html">Desafio 04</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="desafio05.html">Desafio 05</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CABEÇALHO -->
+  <header class="bg-primary text-white text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Tech Assistência</h1>
+      <p class="lead mb-0">
+        Formulário de agendamento de atendimento técnico
+      </p>
+    </div>
+  </header>
+
+  <!-- FORMULÁRIO -->
+  <main class="container my-5 flex-grow-1">
+
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-9">
+
+        <div class="card shadow-sm border-0">
+          <div class="card-body p-4 p-md-5">
+
+            <h2 class="fw-bold text-primary mb-2">
+              Agendar atendimento
+            </h2>
+
+            <p class="text-muted mb-4">
+              Preencha os dados abaixo para solicitar seu atendimento.
+            </p>
+
+            <form action="#" method="post">
+
+              <!-- DADOS DO CLIENTE -->
+              <h5 class="fw-bold mb-3">Dados do cliente</h5>
+
+              <div class="row g-3">
+
+                <div class="col-12 col-md-6">
+                  <label for="nome" class="form-label">
+                    Nome completo
+                  </label>
+                  <input type="text"
+                         class="form-control"
+                         id="nome"
+                         placeholder="Digite seu nome"
+                         required>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="email" class="form-label">
+                    E-mail
+                  </label>
+                  <input type="email"
+                         class="form-control"
+                         id="email"
+                         placeholder="exemplo@email.com"
+                         required>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="telefone" class="form-label">
+                    Telefone / WhatsApp
+                  </label>
+
+                  <div class="input-group">
+                    <span class="input-group-text">+55</span>
+                    <input type="tel"
+                           class="form-control"
+                           id="telefone"
+                           placeholder="(41) 99999-9999"
+                           required>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="cpf" class="form-label">
+                    CPF
+                  </label>
+                  <input type="text"
+                         class="form-control"
+                         id="cpf"
+                         placeholder="000.000.000-00"
+                         required>
+                </div>
+
+              </div>
+
+              <hr class="my-4">
+
+              <!-- DADOS DO SERVIÇO -->
+              <h5 class="fw-bold mb-3">Informações do atendimento</h5>
+
+              <div class="row g-3">
+
+                <div class="col-12 col-md-6">
+                  <label for="servico" class="form-label">
+                    Tipo de serviço
+                  </label>
+
+                  <select class="form-select" id="servico" required>
+                    <option value="" selected disabled>
+                      Selecione um serviço
+                    </option>
+                    <option>Manutenção de computador</option>
+                    <option>Formatação</option>
+                    <option>Instalação de programas</option>
+                    <option>Reparo de notebook</option>
+                    <option>Limpeza de equipamentos</option>
+                    <option>Outros serviços</option>
+                  </select>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="data" class="form-label">
+                    Data desejada
+                  </label>
+
+                  <input type="date"
+                         class="form-control"
+                         id="data"
+                         required>
+                </div>
+
+                <div class="col-12">
+                  <label for="observacoes" class="form-label">
+                    Descreva o problema ou serviço desejado
+                  </label>
+
+                  <textarea class="form-control"
+                            id="observacoes"
+                            rows="4"
+                            placeholder="Descreva aqui os detalhes do atendimento..."></textarea>
+                </div>
+
+              </div>
+
+              <hr class="my-4">
+
+              <!-- CONFIRMAÇÃO -->
+              <div class="form-check mb-4">
+                <input class="form-check-input"
+                       type="checkbox"
+                       id="termos"
+                       required>
+
+                <label class="form-check-label" for="termos">
+                  Confirmo que as informações fornecidas estão corretas
+                  e estou ciente da solicitação de atendimento.
+                </label>
+              </div>
+
+              <!-- BOTÃO -->
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  Enviar solicitação
+                </button>
+              </div>
+
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-dark text-white-50 text-center py-3 mt-auto">
+    <div class="container">
+      <small>
+        Curso Técnico em Desenvolvimento de Sistemas • SESI/SENAI Campo Largo
+      </small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
